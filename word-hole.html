@@ -600,6 +600,8 @@ cards.forEach(card => {
   card.style.display = "none";
 });
 function showRandomCard() {
+  // Activate min height for card pre & post reveal
+  document.querySelector("#cards").classList.add("active");
   // Hide the oracle image
   consult.style.display = "none";
   // Hide the page title
