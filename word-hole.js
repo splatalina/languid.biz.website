@@ -24,6 +24,7 @@ sayBye(){
 */
 
 
+
 const vocabulary = [
   {
     english: ["Pace yourself"],
@@ -37,9 +38,9 @@ const vocabulary = [
     grammar: "V"
   },
   {
-    english: ["To seek assistance/go somewhere],
+    english: ["To seek assistance/go somewhere"],
     spanish: ["Acudir"],
-    grammar: "V",
+    grammar: "V"
   },
   {
     english: ["Steward"],
@@ -49,25 +50,25 @@ const vocabulary = [
   },
   {
     english: ["Quashed"],
-    spanish: ["Anulado", "Desestimado", "Sofocado"],
+    spanish: ["Anulad(a/o/e)", "Desestimad(a/o/e)", "Sofocad(a/o/e)"],
     grammar: "ADJ (P.P.)",
     note: "'Desestimado' can describe a dismissed legal claim; 'anulado' an overturned decision; 'sofocado' a suppressed protest."
   },
   {
     english: ["Ingrained"],
-    spanish: ["Arraigado"],
+    spanish: ["Arraigad(a/o/e)"],
     grammar: "ADJ",
     note: "Describes habits, beliefs, or attitudes that are deeply established."
   },
   {
     english: ["Wary"],
-    spanish: ["Cauteloso", "Desconfiado", "Receloso"],
+    spanish: ["Cautelos(a/o/e)", "Desconfiad(a/o/e)", "Recelos(a/o/e)"],
     grammar: "ADJ",
     note: "'Desconfiado' and 'receloso' emphasize suspicion; 'cauteloso' emphasizes caution."
   },
   {
     english: ["Supportive"],
-    spanish: ["De apoyo", "Comprensivo", "Que brinda apoyo"],
+    spanish: ["De apoyo", "Comprensiv(a/o/e)", "Que brinda apoyo"],
     grammar: "ADJ",
     note: "'Comprensivo' often describes an understanding person; 'de apoyo' can describe an environment or service."
   },
@@ -79,8 +80,8 @@ const vocabulary = [
   },
   {
     english: ["Distraught"],
-    spanish: ["Angustiado", "Desconsolado", "Consternado"],
-    grammar: "ADJ",
+    spanish: ["Angustiad(a/o/e)", "Desconsolad(a/o/e)", "Consternad(a/o/e)"],
+    grammar: "ADJ"
   },
   {
     english: ["Detach"],
@@ -162,14 +163,14 @@ const vocabulary = [
   },
   {
     english: ["Slighted"],
-    spanish: ["Menospreciado", "Desairado"],
+    spanish: ["Menospreciad(a/o/e)", "Desairad(a/o/e)"],
     grammar: "ADJ (P.P.)",
     note: "'Desairado' emphasizes feeling snubbed or overlooked; 'menospreciado' emphasizes being undervalued."
   },
   {
     english: ["Mold", "Cast"],
     spanish: ["Molde"],
-    grammar: "N",
+    grammar: "N"
   },
   {
     english: ["Social background"],
@@ -220,9 +221,10 @@ const vocabulary = [
     grammar: "V"
   },
   {
-    english: ["Highlight (as in, the most memorable or important part of an event or experience)"],
+    english: ["Highlight"],
     spanish: ["Punto culminante", "Aspecto llamativo"],
     grammar: "N",
+    note: "The most memorable or important part of an event or experience."
   },
   {
     english: ["Receiver (electronic device)"],
@@ -285,13 +287,13 @@ const vocabulary = [
   },
   {
     english: ["Whistleblower"],
-    spanish: ["Denunciante (Es decir, alguien que denuncia sospechas de irregularidades, a menudo dentro de una organización)"],
+    spanish: ["Denunciante"],
     grammar: "N",
-    note: "Not every 'denunciante' is a 'whistleblower'."
+    note: "Alguien que denuncia sospechas de irregularidades, a menudo dentro de una organización. Not every 'denunciante' is a 'whistleblower'."
   },
   {
     english: ["Fall through the cracks"],
-    spanish: ["Quedar desatendido", "Pasar inadvertido", "Quedar fuera del sistema"],
+    spanish: ["Quedar desatendid(a/o/e)", "Pasar inadvertid(a/o/e)", "Quedar fuera del sistema"],
     grammar: "V",
     note: "Describes someone or something overlooked or neglected because of gaps in a system."
   }
