@@ -315,3 +315,10 @@ const bye = document.querySelector("#bye");
 const consult = document.querySelector("#consult-button");
 
 let revealTimer = null;
+
+function showRandomCard() {
+  const randomIndex = Math.floor(Math.random() * vocabulary.length);
+  const randomWord = vocabulary[randomIndex];
+
+  console.log(randomWord);
+}
