@@ -72,7 +72,7 @@
 }
 
 /* Fixed space for vocabulary card pre & post reveal */
-#cards {
+#cards.active {
   min-height: 300px;
 }
 
