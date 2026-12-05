@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+	<title>Oracle</title>	
+
+	<link rel="stylesheet" href="./style.css">
+</head>
+<body class="white-on-black">
+	<main>
+
+	GLOSARIO
+		
+		<p></p><img id="consult-button" src="https://i.imgur.com/8iTh6Vr.png" width="200px" height="auto">
+
+	  
+<div>
+  <p>PACE YOURSELF</p>
+  <p>TOME SU TIEMPO</p>
+  <p>VAYA A SU RITMO</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>DISTRAUGHT</p>
+  <p>DESGARRADO</p>
+  <p>ANGUSTIADO</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>DISSIPATE</p>
+  <p>DESVANECER</p>
+  <p>ESPARCIR, DISIPAR</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>RESOURCEFULNESS</p>
+  <p>INGENIOSIDAD</p>
+  <p>INVENTIVA</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>NUANCE</p>
+  <p>MATIZ / MATICES</p>
+  <p>HUE (ENG)</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>LANDSCAPE, "LAY OF THE LAND"</p>
+  <p>PANORAMA</p>
+  <p>PAISAJE (LITERAL)</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>POSTPONE</p>
+  <p>POSTERGAR</p>
+  <p>POSPONER, APLAZAR</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+<div>
+  <p>SURPLUS</p>
+  <p>SUPERÁVIT</p>
+  <p>EXCESO, SOBRANTE</p>
+  <p><a href=oracle.html>Back to oracle</a></p>
+</div>
+
+
+		<p><a href=index.html><img src="https://i.imgur.com/JDSCFEo.png" width="135" height="104"></a></p>
+		
+	</main>
+	<script>
+
+		// hide the cards
+		let cards = document.querySelector("#cards").querySelectorAll("div");
+		cards.forEach((card, index, array) => {
+			card.style.display = "none";
+		})
+
+		// setup the button click
+		let consult = document.querySelector("#consult-button");
+		consult.addEventListener("click", (e) => {
+
+			// hide the consult button
+			e.target.style.display = "none";
+
+			// unhide a random card
+			let card_number = Math.floor(Math.random()*cards.length);
+			cards[card_number].style.display = "block";
+		});
+	
+	</script>
+</body>
+</html>
