@@ -18,8 +18,8 @@
   max-width: 650px;
 }
 
-/* Whichever language appears first */
-#cards .prompt {
+/* First language: big and white */
+#cards > div > p.prompt {
   font-size: 36px;
   font-weight: bold;
   color: white;
@@ -27,16 +27,17 @@
   margin-bottom: 0;
 }
 
-/* Whichever language appears as the translation */
-#cards .translation {
+/* Revealed language: smaller and neon green */
+#cards > div > p.translation {
   font-size: 28px;
+  font-weight: normal;
   color: #10FF10;
   margin-top: 10px;
   margin-bottom: 10px;
 }
 
-/* Space before the first translation */
-#cards .translation.first-translation {
+/* Big gap before translations */
+#cards > div > p.translation.first-translation {
   margin-top: 80px;
 }
 
