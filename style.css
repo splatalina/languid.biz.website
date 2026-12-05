@@ -13,7 +13,6 @@
 
 /* GLOSARIO PAGE */
 
-/* Left-aligned layout with breathing room */
 #cards {
   margin-top: 40px;
   max-width: 650px;
@@ -28,19 +27,17 @@
   margin-bottom: 0;
 }
 
-/* First Spanish translation */
-#cards > div > p:nth-child(2) {
+/* All Spanish translations */
+#cards > div > p:not(:first-child):not(:last-child) {
   font-size: 28px;
   color: #10FF10;
-  margin-top: 80px;
-  margin-bottom: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
-/* Additional synonyms, same size as translation */
-#cards > div > p:nth-child(n+3):not(:last-child) {
-  font-size: 28px;
-  color: #BBBBBB;
-  margin-top: 10px;
+/* Space before the first Spanish translation */
+#cards > div > p:nth-child(2) {
+  margin-top: 80px;
 }
 
 /* Otra vez link */
@@ -50,7 +47,7 @@
 }
 
 #cards > div > p:last-child a {
-  color: #10FF10;
+  color: #FF00FF;
 }
 
 /* Fade in vocabulary text */
@@ -66,3 +63,4 @@
     opacity: 1;
   }
 }
+
