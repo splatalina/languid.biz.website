@@ -7,25 +7,7 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
   <title>Oracle - Glosario</title>
-
   <link rel="stylesheet" href="./style.css">
-
-  <style>
-    /* Space between English and Spanish */
-    #cards > div > p:nth-child(2) {
-      margin-top: 80px;
-    }
-
-    /* Fade in vocabulary text */
-    #cards > div > p {
-      animation: fadeIn 1s ease-in;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-  </style>
 </head>
 
 <body class="white-on-black">
@@ -357,38 +339,33 @@
 </main>
 
 <script>
-
-  // Find all vocabulary cards and the oracle button
   const cards = document.querySelectorAll("#cards > div");
   const consult = document.querySelector("#consult-button");
 
-  // Keep track of the current card and reveal timer
   let currentCardIndex = -1;
   let revealTimer = null;
 
-  // Hide all cards when the page loads
+  // Hide every card initially
   cards.forEach(card => {
     card.style.display = "none";
   });
 
-  // Function to draw a new random vocabulary card
   function showRandomCard() {
 
-    // Cancel any unfinished reveal
+    // Cancel any pending translation reveal
     clearTimeout(revealTimer);
 
     // Hide the oracle image
     consult.style.display = "none";
 
-    // Hide all previous cards
+    // Hide the previous card
     cards.forEach(card => {
       card.style.display = "none";
     });
 
-    // Pick a random card
+    // Choose a new random card
     let randomIndex;
 
-    // Avoid repeating the previous card
     do {
       randomIndex = Math.floor(Math.random() * cards.length);
     } while (
@@ -396,57 +373,44 @@
       cards.length > 1
     );
 
-    // Remember which card was selected
     currentCardIndex = randomIndex;
 
     const card = cards[randomIndex];
     const paragraphs = card.querySelectorAll("p");
 
-    // Hide Spanish, synonyms, and Otra vez
+    // Hide Spanish translations and Otra vez
     paragraphs.forEach((p, index) => {
       if (index > 0) {
         p.style.display = "none";
       }
     });
 
-    // Show the English word immediately
+    // Show the English word
     card.style.display = "block";
 
-    // Wait 3 seconds, then reveal the translations
+    // Reveal translations after 3 seconds
     revealTimer = setTimeout(() => {
-
       paragraphs.forEach((p, index) => {
         if (index > 0) {
           p.style.display = "block";
         }
       });
-
     }, 3000);
-
   }
 
-  // Clicking the oracle image draws the first word
+  // First click on the oracle image
   consult.addEventListener("click", showRandomCard);
 
-  // Make every Otra vez link draw a new word
+  // Otra vez generates a new word without reloading
   cards.forEach(card => {
-
     const link = card.querySelector("a");
 
-    link.addEventListener("click", (event) => {
-
-      // Stop the link from reloading the page
+    link.addEventListener("click", event => {
       event.preventDefault();
-
-      // Draw another word
       showRandomCard();
-
     });
-
   });
-
 </script>
 
 </body>
 </html>
-
