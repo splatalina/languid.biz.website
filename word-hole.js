@@ -322,3 +322,5 @@ function showRandomCard() {
 
   console.log(randomWord);
 }
+
+consult.addEventListener("click", showRandomCard);
