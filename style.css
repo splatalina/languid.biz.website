@@ -46,9 +46,14 @@
   font-size: 18px;
 }
 
-#cards > div > p:last-child a {
+#cards > div > p:last-child button {
+  background: none;
+  border: none;
+  padding: 0;
   color: #FF00FF;
-}
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 
 /* Fade in vocabulary text */
 #cards > div > p {
@@ -67,15 +72,5 @@
 /* Fixed space for vocabulary card pre & post reveal */
 #cards {
   min-height: 300px;
-}
-/* Make card button look like normal albeit pink hyperlink*/
-#cards button {
-  background: none;
-  border: none;
-  padding: 0;
-  color: hotpink;
-  font: inherit;
-  text-decoration: underline;
-  cursor: pointer;
 }
 
