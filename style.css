@@ -64,3 +64,8 @@
   }
 }
 
+/* Fixed space for vocabulary card pre & post reveal */
+#cards {
+  min-height: 300px;
+}
+
