@@ -18,8 +18,8 @@
   max-width: 650px;
 }
 
-/* English vocabulary word */
-#cards > div > p:first-child {
+/* Whichever language appears first */
+#cards .prompt {
   font-size: 36px;
   font-weight: bold;
   color: white;
@@ -27,20 +27,20 @@
   margin-bottom: 0;
 }
 
-/* All Spanish translations */
-#cards > div > p:not(:first-child):not(:last-child) {
+/* Whichever language appears as the translation */
+#cards .translation {
   font-size: 28px;
   color: #10FF10;
   margin-top: 10px;
   margin-bottom: 10px;
 }
 
-/* Space before the first Spanish translation */
-#cards > div > p:nth-child(2) {
+/* Space before the first translation */
+#cards .translation.first-translation {
   margin-top: 80px;
 }
 
-/* Otra vez link */
+
 /* Otra vez button */
 #cards button {
   background: none;
