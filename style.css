@@ -11,81 +11,79 @@
 }
 
 
-/* GLOSARIO PAGE */
+/* WORD-HOLE PAGE */
 
-#cards {
-  margin-top: 40px;
-  max-width: 650px;
+
+/* Hide these screens until needed */
+#card,
+#bye {
+  display: none;
 }
 
+/* Vocabulary card container */
+#card {
+  margin-top: 40px;
+  max-width: 650px;
+  min-height: 400px;
+}
 
 /* First language: big and white */
-#cards > div > p.prompt {
+#first-word {
   font-size: 36px;
   font-weight: bold;
   color: white;
   line-height: 1.3;
   margin-top: 10px;
-  margin-bottom: 0;
 }
 
-/* Revealed language: smaller and neon green */
-#cards > div > p.translation {
-  font-size: 28px;
-  font-weight: normal;
-  color: #10FF10;
-  margin-top: 10px;
-  margin-bottom: 10px;
-}
-
-/* Space before the translations */
-#cards > div > p.translation.first-translation {
-  margin-top: 80px;
-}
-
-/* Part of speech, always with the prompt */
-#cards .grammar {
-  display: block;
+/* Part of speech */
+#part-of-speech {
   color: white;
   font-size: 22px;
   margin-top: 8px;
 }
 
-/* Decorative circumpunct borders */
-#cards > div > p.circumpunct {
+/* Revealed translation: smaller and neon green */
+#last-word {
   font-size: 28px;
+  color: #10FF10;
+  margin-top: 80px;
+}
+
+/* Contextual vocabulary note */
+#word-note {
+  font-size: 16px;
   color: white;
+  margin-top: 20px;
+}
+
+/* Decorative circumpunct borders */
+.divider {
+  font-size: 28px;
   line-height: 1.3;
   white-space: nowrap;
   margin: 0;
 }
 
-/* Lower border appears with the translations */
-#cards > div > p.bottom-border {
+#bottom-divider {
   color: #10FF10;
   margin-top: 20px;
 }
 
-
-
-/* Otra vez button */
-#cards button {
-  background: none;
-  border: none;
-  padding: 0;
+/* Otra Vez button */
+#otra-vez {
   color: #FF00FF;
-  font: inherit;
   font-size: 18px;
   text-decoration: underline;
   cursor: pointer;
-}
-
-#cards > div > p:last-child {
   margin-top: 60px;
 }
 
 /* Fade in vocabulary text */
-#cards > div > p {
+#first-word,
+#last-word,
+#part-of-speech,
+#word-note {
   animation: fadeIn 1s ease-in;
 }
 
@@ -96,10 +94,5 @@
   to {
     opacity: 1;
   }
-}
-
-/* Fixed space for vocabulary card pre & post reveal */
-#cards.active {
-  min-height: 400px;
 }
 
