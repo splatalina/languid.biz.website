@@ -358,3 +358,14 @@ lastWord.textContent = spanishFirst
 }
 
 consult.addEventListener("click", showRandomCard);
+otraVez.addEventListener("click", showRandomCard);
+
+function goodBye() {
+  clearTimeout(revealTimer);
+
+  welcome.style.display = "none";
+  card.style.display = "none";
+  bye.style.display = "block";
+}
+
+exitButton.addEventListener("click", goodBye);
