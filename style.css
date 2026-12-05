@@ -41,19 +41,20 @@
 }
 
 /* Otra vez link */
-#cards > div > p:last-child {
-  margin-top: 60px;
-  font-size: 18px;
-}
-
-#cards > div > p:last-child button {
+/* Otra vez button */
+#cards button {
   background: none;
   border: none;
   padding: 0;
   color: #FF00FF;
   font: inherit;
+  font-size: 18px;
   text-decoration: underline;
   cursor: pointer;
+}
+
+#cards > div > p:last-child {
+  margin-top: 60px;
 }
 
 /* Fade in vocabulary text */
