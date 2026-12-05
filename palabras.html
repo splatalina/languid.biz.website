@@ -1,104 +1,452 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
-	<title>Oracle</title>	
+  <title>Oracle - Glosario</title>
 
-	<link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css">
+
+  <style>
+    /* Space between English and Spanish */
+    #cards > div > p:nth-child(2) {
+      margin-top: 80px;
+    }
+
+    /* Fade in vocabulary text */
+    #cards > div > p {
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
 </head>
+
 <body class="white-on-black">
-	<main>
+<main>
 
-	GLOSARIO
-		
-		<p></p><img id="consult-button" src="https://i.imgur.com/8iTh6Vr.png" width="200px" height="auto">
+  GLOSARIO
 
-		<div id="cards">
-	  
-<div>
-  <p>PACE YOURSELF</p>
-  <p>TOME SU TIEMPO</p>
-  <p>VAYA A SU RITMO</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+  <p></p>
 
-<div>
-  <p>DISTRAUGHT</p>
-  <p>DESGARRADO</p>
-  <p>ANGUSTIADO</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+  <img
+    id="consult-button"
+    src="https://i.imgur.com/8iTh6Vr.png"
+    width="200"
+    alt="Consult the oracle"
+    style="cursor: pointer;"
+  >
 
-<div>
-  <p>DISSIPATE</p>
-  <p>DESVANECER</p>
-  <p>ESPARCIR, DISIPAR</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+  <div id="cards">
 
-<div>
-  <p>RESOURCEFULNESS</p>
-  <p>INGENIOSIDAD</p>
-  <p>INVENTIVA</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+    <div>
+      <p>Address</p>
+      <p>Dirigir</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-<div>
-  <p>NUANCE</p>
-  <p>MATIZ / MATICES</p>
-  <p>HUE (ENG)</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+    <div>
+      <p>Article of clothing, Garment</p>
+      <p>Prenda de vestir</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-<div>
-  <p>LANDSCAPE, "LAY OF THE LAND"</p>
-  <p>PANORAMA</p>
-  <p>PAISAJE (LITERAL)</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+    <div>
+      <p>Attend, Show up, Approach</p>
+      <p>Acudir</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-<div>
-  <p>POSTPONE</p>
-  <p>POSTERGAR</p>
-  <p>POSPONER, APLAZAR</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+    <div>
+      <p>Bow (boat)</p>
+      <p>Proa</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-<div>
-  <p>SURPLUS</p>
-  <p>SUPERÁVIT</p>
-  <p>EXCESO, SOBRANTE</p>
-  <p><a href=oracle.html>Back to oracle</a></p>
-</div>
+    <div>
+      <p>Detach</p>
+      <p>Desprender</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-			</div>
+    <div>
+      <p>Dissipate</p>
+      <p>Desvanecer</p>
+      <p>Esparcir, Disipar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-		<p><a href=index.html><img src="https://i.imgur.com/JDSCFEo.png" width="135" height="104"></a></p>
-		
-	</main>
-	<script>
+    <div>
+      <p>Distraught</p>
+      <p>Desgarrado</p>
+      <p>Angustiado</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-		// hide the cards
-		let cards = document.querySelector("#cards").querySelectorAll("div");
-		cards.forEach((card, index, array) => {
-			card.style.display = "none";
-		})
+    <div>
+      <p>Enact</p>
+      <p>Promulgar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-		// setup the button click
-		let consult = document.querySelector("#consult-button");
-		consult.addEventListener("click", (e) => {
+    <div>
+      <p>Envision</p>
+      <p>Imaginarse</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-			// hide the consult button
-			e.target.style.display = "none";
+    <div>
+      <p>Erode</p>
+      <p>Erosionar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
 
-			// unhide a random card
-			let card_number = Math.floor(Math.random()*cards.length);
-			cards[card_number].style.display = "block";
-		});
-	
-	</script>
+    <div>
+      <p>Exceed</p>
+      <p>Sobrepasar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Explode</p>
+      <p>Estallar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Fenceline</p>
+      <p>Línea de cerco</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Flag</p>
+      <p>Señalar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Highlight</p>
+      <p>Punto culminante / Aspecto llamativo</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Highlight</p>
+      <p>Destacar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Ingrained</p>
+      <p>Arraigado</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Keychain</p>
+      <p>Llavero</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Landscape, "Lay of the land"</p>
+      <p>Panorama</p>
+      <p>Paisaje (literal)</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Locator</p>
+      <p>Localizador</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Mold, Cast, Shape</p>
+      <p>Molde</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Non-judgmentally</p>
+      <p>Sin emitir juicios</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Nuance</p>
+      <p>Matiz / Matices</p>
+      <p>Hue (ENG)</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Overlap</p>
+      <p>Solapar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Overlap</p>
+      <p>Superposición</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Pace yourself</p>
+      <p>Tome su tiempo</p>
+      <p>Vaya a su ritmo</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Postpone</p>
+      <p>Postergar</p>
+      <p>Posponer, Aplazar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Pour down</p>
+      <p>Diluviar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Prayer</p>
+      <p>Plegaria</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Proselytizing</p>
+      <p>Proselitismo</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Quashed</p>
+      <p>Aplastado</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Receiver (electronic device)</p>
+      <p>Receptor</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Refrain</p>
+      <p>Abstenerse</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Resourcefulness</p>
+      <p>Ingeniosidad</p>
+      <p>Inventiva</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Sender</p>
+      <p>Remitente</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Slighted</p>
+      <p>Menospreciado</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Snapshot</p>
+      <p>Instantánea</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Social background</p>
+      <p>Origen social</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Stem from</p>
+      <p>Provenir de</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Steward</p>
+      <p>Administrar</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Stewardship</p>
+      <p>Gestión responsable</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Supportive</p>
+      <p>De apoyo</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Surplus</p>
+      <p>Superávit</p>
+      <p>Exceso, Sobrante</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Synonym</p>
+      <p>Sinónimo</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Translated closed captions</p>
+      <p>Subtítulos traducidos</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Triggers</p>
+      <p>Desencadenantes</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Wary</p>
+      <p>Cauteloso</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+    <div>
+      <p>Whistleblower</p>
+      <p>Denunciante</p>
+      <p><a href="palabras.html">Otra vez</a></p>
+    </div>
+
+  </div>
+
+  <p>
+    <a href="index.html">
+      <img
+        src="https://i.imgur.com/JDSCFEo.png"
+        width="135"
+        height="104"
+        alt="Home"
+      >
+    </a>
+  </p>
+
+</main>
+
+<script>
+
+  // Find all vocabulary cards and the oracle button
+  const cards = document.querySelectorAll("#cards > div");
+  const consult = document.querySelector("#consult-button");
+
+  // Keep track of the current card and reveal timer
+  let currentCardIndex = -1;
+  let revealTimer = null;
+
+  // Hide all cards when the page loads
+  cards.forEach(card => {
+    card.style.display = "none";
+  });
+
+  // Function to draw a new random vocabulary card
+  function showRandomCard() {
+
+    // Cancel any unfinished reveal
+    clearTimeout(revealTimer);
+
+    // Hide the oracle image
+    consult.style.display = "none";
+
+    // Hide all previous cards
+    cards.forEach(card => {
+      card.style.display = "none";
+    });
+
+    // Pick a random card
+    let randomIndex;
+
+    // Avoid repeating the previous card
+    do {
+      randomIndex = Math.floor(Math.random() * cards.length);
+    } while (
+      randomIndex === currentCardIndex &&
+      cards.length > 1
+    );
+
+    // Remember which card was selected
+    currentCardIndex = randomIndex;
+
+    const card = cards[randomIndex];
+    const paragraphs = card.querySelectorAll("p");
+
+    // Hide Spanish, synonyms, and Otra vez
+    paragraphs.forEach((p, index) => {
+      if (index > 0) {
+        p.style.display = "none";
+      }
+    });
+
+    // Show the English word immediately
+    card.style.display = "block";
+
+    // Wait 3 seconds, then reveal the translations
+    revealTimer = setTimeout(() => {
+
+      paragraphs.forEach((p, index) => {
+        if (index > 0) {
+          p.style.display = "block";
+        }
+      });
+
+    }, 3000);
+
+  }
+
+  // Clicking the oracle image draws the first word
+  consult.addEventListener("click", showRandomCard);
+
+  // Make every Otra vez link draw a new word
+  cards.forEach(card => {
+
+    const link = card.querySelector("a");
+
+    link.addEventListener("click", (event) => {
+
+      // Stop the link from reloading the page
+      event.preventDefault();
+
+      // Draw another word
+      showRandomCard();
+
+    });
+
+  });
+
+</script>
+
 </body>
 </html>
+
