@@ -70,13 +70,18 @@
   margin-top: 20px;
 }
 
-/* Otra Vez button */
+/* Otra Vez: magenta */
 #otra-vez {
   color: #FF00FF;
-  font-size: 18px;
   text-decoration: underline;
   cursor: pointer;
-  margin-top: 60px;
+}
+
+/* Exit: neon green */
+#exit-button {
+  color: #10FF10;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 /* Fade in vocabulary text */
