@@ -36,9 +36,9 @@
   margin-bottom: 10px;
 }
 
-/* Big gap before translations */
+/* Gap before translations */
 #cards > div > p.translation.first-translation {
-  margin-top: 80px;
+  margin-top: 40px;
 }
 
 
