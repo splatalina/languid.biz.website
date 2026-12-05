@@ -309,6 +309,7 @@ const wordNote = document.querySelector("#word-note");
 const topDivider = document.querySelector("#top-divider");
 const bottomDivider = document.querySelector("#bottom-divider");
 const otraVez = document.querySelector("#otra-vez");
+const exitButton = document.querySelector("#exit-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
@@ -317,6 +318,12 @@ const consult = document.querySelector("#consult-button");
 let revealTimer = null;
 
 function showRandomCard() {
+  lastWord.style.display = "none";
+wordNote.style.display = "none";
+bottomDivider.style.display = "none";
+otraVez.style.display = "none";
+exitButton.style.display = "none";
+  
   const randomIndex = Math.floor(Math.random() * vocabulary.length);
   const randomWord = vocabulary[randomIndex];
 
@@ -331,6 +338,8 @@ partOfSpeech.textContent = randomWord.grammar;
 lastWord.textContent = spanishFirst
   ? randomWord.english.join(", ")
   : randomWord.spanish.join(", ");
+
+  wordNote.textContent = randomWord.note || "";
   
   welcome.style.display = "none";
   card.style.display = "block";
