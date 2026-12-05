@@ -1,5 +1,25 @@
 /*
+CSS
+  Hide #bye and #card as default
 
+ON LOAD
+  Attach welcome button functionality to #consult addEventListener("click", showRandomCard)
+  #exit-button.addEventListener("click", sayBye) <- we'll define say by to show #bye and hide others
+  attach otra vez to showRandomCard
+
+showRandomCard(){
+  - show top border
+  - get the full card list
+  - pick one at random
+  - populate #first-card etc...
+  - handle timing/delay
+    1. first card + part of speech
+    2. last-card
+    3. otra vez
+}
+
+sayBye(){
+}
 */
 
 const cards = document.querySelectorAll("#cards > div");
