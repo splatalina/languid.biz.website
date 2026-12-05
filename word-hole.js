@@ -8,14 +8,15 @@ ON LOAD
   attach otra vez to showRandomCard
 
 showRandomCard(){
-  - show top border
   - get the full card list
   - pick one at random
   - populate #first-card etc...
   - handle timing/delay
+    0. hide 2,3,4
     1. first card + part of speech
     2. last-card
-    3. otra vez
+    3. bottom border
+    4. otra vez
 }
 
 sayBye(){
