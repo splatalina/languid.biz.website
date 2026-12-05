@@ -591,78 +591,119 @@
 
 <script>
   
+
 const cards = document.querySelectorAll("#cards > div");
 const consult = document.querySelector("#consult-button");
 const dontFear = document.querySelector("#titulo");
+const cardsContainer = document.querySelector("#cards");
 
 let revealTimer = null;
 
-// Hide all cards when the page first loads
+// Prepare each card once, using your existing HTML
 cards.forEach(card => {
+  const paragraphs = Array.from(card.querySelectorAll("p"));
+  const english = paragraphs[0];
+  const spanish = paragraphs.filter(p =>
+    p !== english && !p.querySelector("button")
+  );
+  const buttonParagraph = paragraphs.find(p => p.querySelector("button"));
+
+  // Extract the part of speech from the English word
+  const englishText = english.textContent
+    .replace(/☉/g, "")
+    .trim();
+
+  const partOfSpeech = englishText.match(/\((N|V|ADJ|ADV(?:\s*-\s*P\.P\.)?)\)$/);
+
+  const label = partOfSpeech ? partOfSpeech[0] : "";
+
+  // Remove the old decorations and part-of-speech label
+  english.textContent = englishText
+    .replace(/\s*\((N|V|ADJ|ADV(?:\s*-\s*P\.P\.)?)\)$/, "")
+    .trim();
+
+  spanish.forEach(p => {
+    p.textContent = p.textContent.replace(/☉/g, "").trim();
+  });
+
+  // Create permanent decorative borders
+  const topBorder = document.createElement("p");
+  topBorder.className = "circumpunct top-border";
+  topBorder.textContent = "☉ ".repeat(13).trim();
+
+  const bottomBorder = document.createElement("p");
+  bottomBorder.className = "circumpunct bottom-border";
+  bottomBorder.textContent = "☉ ".repeat(13).trim();
+
+  // Separate part-of-speech label
+  const grammar = document.createElement("span");
+  grammar.className = "grammar";
+  grammar.textContent = label;
+
+  card.prepend(topBorder);
+  card.insertBefore(bottomBorder, buttonParagraph);
+
+  card.dataset.ready = "true";
   card.style.display = "none";
+
+  // Save references for later
+  card._english = english;
+  card._spanish = spanish;
+  card._buttonParagraph = buttonParagraph;
+  card._grammar = grammar;
+  card._topBorder = topBorder;
+  card._bottomBorder = bottomBorder;
 });
 
 function showRandomCard() {
+  cardsContainer.classList.add("active");
 
-  // Activate min height for card pre & post reveal
-  document.querySelector("#cards").classList.add("active");
-
-  // Hide the oracle image
   consult.style.display = "none";
-
-  // Hide the page title
   dontFear.style.display = "none";
 
-  // Hide all previous cards
+  clearTimeout(revealTimer);
+
   cards.forEach(card => {
     card.style.display = "none";
   });
 
-  // Cancel a pending translation reveal
-  clearTimeout(revealTimer);
-
-  // Choose a random card
   const randomIndex = Math.floor(Math.random() * cards.length);
   const card = cards[randomIndex];
 
-  // Identify the English word, Spanish translations, and button
-  const paragraphs = Array.from(card.querySelectorAll("p"));
+  const english = card._english;
+  const spanish = card._spanish;
+  const buttonParagraph = card._buttonParagraph;
+  const grammar = card._grammar;
 
-  const english = paragraphs[0];
-
-  const spanish = paragraphs.filter(p =>
-    p !== english && !p.querySelector("button")
-  );
-
-  const buttonParagraph = paragraphs.find(p =>
-    p.querySelector("button")
-  );
-
-  // Randomly decide which language appears first
+  // Randomly choose the starting language
   const spanishFirst = Math.random() < 0.5;
 
   const prompts = spanishFirst ? spanish : [english];
   const translations = spanishFirst ? [english] : spanish;
 
-  // Reset all paragraphs
-  paragraphs.forEach(p => {
-    p.style.display = "none";
-    p.style.order = "";
+  // Clear previous roles and hide vocabulary
+  [english, ...spanish].forEach(p => {
     p.classList.remove("prompt", "translation", "first-translation");
+    p.style.display = "none";
   });
 
-  // Use flexbox so we can rearrange the languages
-  card.style.display = "flex";
-  card.style.flexDirection = "column";
+  buttonParagraph.style.display = "none";
 
-  // Display the first language immediately
+  // Rebuild the card in the correct order
+  card.replaceChildren();
+
+  card.appendChild(card._topBorder);
+
   prompts.forEach(p => {
     p.classList.add("prompt");
-    p.style.order = "1";
     p.style.display = "block";
+    card.appendChild(p);
   });
 
-  // Prepare the translations, but keep them hidden
+  // Put grammar immediately after the prompt
+  grammar.style.display = labelVisible(grammar) ? "block" : "none";
+  card.appendChild(grammar);
+
   translations.forEach((p, index) => {
     p.classList.add("translation");
 
@@ -670,32 +711,35 @@ function showRandomCard() {
       p.classList.add("first-translation");
     }
 
-    p.style.order = "2";
-    p.style.display = "none";
+    card.appendChild(p);
   });
 
-  // Keep Otra vez below the translations
-  if (buttonParagraph) {
-    buttonParagraph.style.order = "3";
-    buttonParagraph.style.display = "none";
-  }
+  card.appendChild(card._bottomBorder);
+  card.appendChild(buttonParagraph);
 
-  // Reveal translations and Otra vez after 3 seconds
+  card.style.display = "block";
+
+  // Reveal translations and bottom border after 3 seconds
+  card._bottomBorder.style.display = "none";
+
   revealTimer = setTimeout(() => {
     translations.forEach(p => {
       p.style.display = "block";
     });
 
-    if (buttonParagraph) {
-      buttonParagraph.style.display = "block";
-    }
+    card._bottomBorder.style.display = "block";
+    buttonParagraph.style.display = "block";
   }, 3000);
 }
 
-// Clicking the oracle starts the vocabulary exercise
+function labelVisible(grammar) {
+  return grammar.textContent.trim() !== "";
+}
+
+// Click the oracle image to begin
 consult.addEventListener("click", showRandomCard);
 
-// Otra vez selects another card without reloading
+// Click Otra vez for another random card
 cards.forEach(card => {
   const button = card.querySelector("button");
 
@@ -704,6 +748,7 @@ cards.forEach(card => {
     showRandomCard();
   });
 });
+
 
 </script>
 
