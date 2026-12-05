@@ -322,6 +322,9 @@ function showRandomCard() {
 
   firstWord.textContent = randomWord.english.join(", ");
   partOfSpeech.textContent = randomWord.grammar;
+  
+  welcome.style.display = "none";
+  card.style.display = "block";
 }
 
 consult.addEventListener("click", showRandomCard);
