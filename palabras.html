@@ -510,65 +510,44 @@
 </main>
 
 <script>
-  const cards = document.querySelectorAll("#cards > div");
-  const consult = document.querySelector("#consult-button");
-
-  let currentCardIndex = -1;
-  let revealTimer = null;
-
-  // Hide all cards when the page first loads
+  
+const cards = document.querySelectorAll("#cards > div");
+const consult = document.querySelector("#consult-button");
+let revealTimer = null;
+// Hide all cards when the page first loads
+cards.forEach(card => {
+  card.style.display = "none";
+});
+function showRandomCard() {
+  // Hide the oracle image
+  consult.style.display = "none";
+  // Hide all previous cards
   cards.forEach(card => {
     card.style.display = "none";
   });
-
-  function showRandomCard() {
-
-    // Cancel a pending translation reveal
-    clearTimeout(revealTimer);
-
-    // Hide the oracle image
-    consult.style.display = "none";
-
-    // Hide all previous cards
-    cards.forEach(card => {
-      card.style.display = "none";
-    });
-
-    // Choose a random card without repeating the last one
-    let randomIndex;
-
-    do {
-      randomIndex = Math.floor(Math.random() * cards.length);
-    } while (
-      randomIndex === currentCardIndex &&
-      cards.length > 1
-    );
-
-    currentCardIndex = randomIndex;
-
-    const card = cards[randomIndex];
-    const paragraphs = card.querySelectorAll("p");
-
-    // Hide Spanish translations and Otra vez
+  // Cancel a pending translation reveal
+  clearTimeout(revealTimer);
+  // Choose a random card
+  const randomIndex = Math.floor(Math.random() * cards.length);
+  const card = cards[randomIndex];
+  const paragraphs = card.querySelectorAll("p");
+  // Hide Spanish translations and Otra vez
+  paragraphs.forEach((p, index) => {
+    if (index > 0) {
+      p.style.display = "none";
+    }
+  });
+  // Display the English word immediately
+  card.style.display = "block";
+  // Reveal translations and Otra vez after 5 seconds
+  revealTimer = setTimeout(() => {
     paragraphs.forEach((p, index) => {
       if (index > 0) {
-        p.style.display = "none";
+        p.style.display = "block";
       }
     });
-
-    // Display the English word immediately
-    card.style.display = "block";
-
-    // Reveal translations and Otra vez after 5 seconds
-    revealTimer = setTimeout(() => {
-      paragraphs.forEach((p, index) => {
-        if (index > 0) {
-          p.style.display = "block";
-        }
-      });
-    }, 1500);
-
-  }
+  }, 5000);
+}
 
   // Clicking the oracle starts the vocabulary exercise
   consult.addEventListener("click", showRandomCard);
