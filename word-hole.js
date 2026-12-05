@@ -318,6 +318,9 @@ const consult = document.querySelector("#consult-button");
 let revealTimer = null;
 
 function showRandomCard() {
+
+  clearTimeout(revealTimer);
+  
   lastWord.style.display = "none";
 wordNote.style.display = "none";
 bottomDivider.style.display = "none";
@@ -343,6 +346,15 @@ lastWord.textContent = spanishFirst
   
   welcome.style.display = "none";
   card.style.display = "block";
+
+  revealTimer = setTimeout(function() {
+  lastWord.style.display = "block";
+  wordNote.style.display = randomWord.note ? "block" : "none";
+  bottomDivider.style.display = "block";
+  otraVez.style.display = "block";
+  exitButton.style.display = "block";
+}, 3000);
+  
 }
 
 consult.addEventListener("click", showRandomCard);
