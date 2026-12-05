@@ -320,7 +320,8 @@ function showRandomCard() {
   const randomIndex = Math.floor(Math.random() * vocabulary.length);
   const randomWord = vocabulary[randomIndex];
 
-  console.log(randomWord);
+  firstWord.textContent = randomWord.english.join(", ");
+  partOfSpeech.textContent = randomWord.grammar;
 }
 
 consult.addEventListener("click", showRandomCard);
