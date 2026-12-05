@@ -11,7 +11,7 @@
 <body class="white-on-black">
 <main>
 
-  Do not fear
+  <p id="titulo">Do not fear</p>
 
   <p></p>
 
@@ -513,6 +513,7 @@
   
 const cards = document.querySelectorAll("#cards > div");
 const consult = document.querySelector("#consult-button");
+const dontFear = document.querySelector("#titulo");
 let revealTimer = null;
 // Hide all cards when the page first loads
 cards.forEach(card => {
@@ -521,6 +522,8 @@ cards.forEach(card => {
 function showRandomCard() {
   // Hide the oracle image
   consult.style.display = "none";
+  // Hide the page title
+  dontFear.style.display = "none";
   // Hide all previous cards
   cards.forEach(card => {
     card.style.display = "none";
