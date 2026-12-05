@@ -320,8 +320,17 @@ function showRandomCard() {
   const randomIndex = Math.floor(Math.random() * vocabulary.length);
   const randomWord = vocabulary[randomIndex];
 
-  firstWord.textContent = randomWord.english.join(", ");
-  partOfSpeech.textContent = randomWord.grammar;
+  const spanishFirst = Math.random() < 0.5;
+
+firstWord.textContent = spanishFirst
+  ? randomWord.spanish.join(", ")
+  : randomWord.english.join(", ");
+
+partOfSpeech.textContent = randomWord.grammar;
+
+lastWord.textContent = spanishFirst
+  ? randomWord.english.join(", ")
+  : randomWord.spanish.join(", ");
   
   welcome.style.display = "none";
   card.style.display = "block";
