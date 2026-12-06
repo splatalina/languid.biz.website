@@ -347,15 +347,17 @@ lastWord.textContent = spanishFirst
   welcome.style.display = "none";
   card.style.display = "block";
 
-  revealTimer = setTimeout(function() {
+revealTimer = setTimeout(function() {
   lastWord.style.display = "block";
   wordNote.style.display = randomWord.note ? "block" : "none";
   bottomDivider.style.display = "block";
-  otraVez.style.display = "block";
-  exitButton.style.display = "block";
+
+  setTimeout(function() {
+    otraVez.style.display = "block";
+    exitButton.style.display = "block";
+  }, 1000);
+
 }, 3000);
-  
-}
 
 consult.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
