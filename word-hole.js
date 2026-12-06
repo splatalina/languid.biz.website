@@ -313,7 +313,7 @@ const exitButton = document.querySelector("#exit-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
-const consult = document.querySelector("#consult-button");
+const enterHole = document.querySelector("#enter-hole-button");
 
 let revealTimer = null;
 
@@ -357,7 +357,7 @@ lastWord.textContent = spanishFirst
   
 }
 
-consult.addEventListener("click", showRandomCard);
+exitHole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
 
 function goodBye() {
