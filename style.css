@@ -14,99 +14,100 @@
 /* WORD-HOLE PAGE */
 
 
-/* Hide these screens until needed */
-#card,
-#bye {
-  display: none;
-}
+    /* Hide these screens until needed */
+    #card,
+    #bye {
+      display: none;
+    }
 
-/* Vocabulary card container */
-#card {
-  margin-top: 40px;
-  max-width: 650px;
-  min-height: 400px;
-}
+    /* Vocabulary card container */
+    #card {
+      margin-top: 40px;
+      max-width: 650px;
+      min-height: 400px;
+    }
 
-/* First language: big and white */
-#first-word {
-  font-size: 36px;
-  font-weight: bold;
-  color: white;
-  line-height: 1.3;
-  margin-top: 10px;
-}
+    /* First language: big and white */
+    #first-word {
+      font-size: 36px;
+      font-weight: bold;
+      color: #DEDEDE;
+      line-height: 1.3;
+      margin-top: 10px;
+    }
 
-/* Part of speech */
-#part-of-speech {
-  color: white;
-  font-size: 22px;
-  margin-top: 8px;
-}
+    /* Part of speech */
+    #part-of-speech {
+      color: #DEDEDE;
+      font-size: 22px;
+      margin-top: 8px;
+    }
 
-/* Revealed translation: smaller and neon green */
-#last-word {
-  font-size: 28px;
-  color: #10FF10;
-  margin-top: 80px;
-}
+    /* Revealed translation: smaller and neon green */
+    #last-word {
+      font-size: 28px;
+      color: #10FF10;
+      margin-top: 80px;
+    }
 
-/* Contextual vocabulary note */
-#word-note {
-  font-size: 16px;
-  color: white;
-  margin-top: 20px;
-}
+    /* Contextual vocabulary note */
+    #word-note {
+      font-size: 16px;
+      color: #DEDEDE;
+      margin-top: 20px;
+    }
 
-/* Decorative circumpunct borders */
-.divider {
-  font-size: 28px;
-  line-height: 1.3;
-  white-space: nowrap;
-  margin: 0;
-}
+    /* Decorative circumpunct borders */
+    .divider {
+      font-size: 28px;
+      line-height: 1.3;
+      white-space: nowrap;
+      margin: 0;
+    }
 
-#bottom-divider {
-  color: #10FF10;
-  margin-top: 20px;
-}
+    #bottom-divider {
+      color: #10FF10;
+      margin-top: 20px;
+    }
 
-/* Otra Vez: magenta */
-#otra-vez {
-  color: #FF00FF;
-  text-decoration: underline;
-  cursor: pointer;
-  margin-top: 35px;
-}
+    /* Otra Vez: magenta */
+    #otra-vez {
+      color: #FF00FF;
+      text-decoration: underline;
+      cursor: pointer;
+      margin-top: 35px;
+    }
 
-/* Exit: neon green */
-#exit-button {
-  color: #10FF10;
-  text-decoration: underline;
-  cursor: pointer;
-  margin-top: 35px;
-}
+    /* Exit: neon green */
+    #exit-button {
+      color: #10FF10;
+      text-decoration: underline;
+      cursor: pointer;
+      margin-top: 35px;
+    }
 
-/* Fade in vocabulary text and buttons */
-#first-word,
-#part-of-speech,
-#last-word,
-#word-note,
-#bottom-divider,
-#otra-vez,
-#exit-button {
-  animation: fadeIn 1s ease-in;
-}
-#otra-vez,
-#exit-button {
-  animation: fadeIn 3s ease-in;
-}
+    /* Fade in vocabulary text and buttons */
+    #first-word,
+    #part-of-speech,
+    #last-word,
+    #word-note,
+    #bottom-divider,
+    #otra-vez,
+    #exit-button {
+      animation: fadeIn 1s ease-in;
+    }
+    
+    #otra-vez,
+    #exit-button {
+      animation: fadeIn 3s ease-in;
+    }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
 
