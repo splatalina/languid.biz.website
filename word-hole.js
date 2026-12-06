@@ -3,7 +3,7 @@ CSS
   Hide #bye and #card as default
 
 ON LOAD
-  Attach welcome button functionality to #consult addEventListener("click", showRandomCard)
+  Attach welcome button functionality to #enter-hole addEventListener("click", showRandomCard)
   #exit-button.addEventListener("click", sayBye) <- we'll define say by to show #bye and hide others
   attach otra vez to showRandomCard
 
@@ -313,7 +313,7 @@ const exitButton = document.querySelector("#exit-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
-const consult = document.querySelector("#consult-button");
+const enter-hole = document.querySelector("#enter-hole-button");
 
 let revealTimer = null;
 
@@ -359,7 +359,7 @@ revealTimer = setTimeout(function() {
 
 }, 3000);
 
-consult.addEventListener("click", showRandomCard);
+enter-hole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
 
 function goodBye() {
