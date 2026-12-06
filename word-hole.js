@@ -357,7 +357,7 @@ lastWord.textContent = spanishFirst
   
 }
 
-exitHole.addEventListener("click", showRandomCard);
+enterHole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
 
 function goodBye() {
