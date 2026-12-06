@@ -75,6 +75,7 @@
   color: #FF00FF;
   text-decoration: underline;
   cursor: pointer;
+  margin-top: 35px;
 }
 
 /* Exit: neon green */
@@ -82,6 +83,7 @@
   color: #10FF10;
   text-decoration: underline;
   cursor: pointer;
+  margin-top: 35px;
 }
 
 /* Fade in vocabulary text and buttons */
