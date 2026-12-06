@@ -310,6 +310,7 @@ const topDivider = document.querySelector("#top-divider");
 const bottomDivider = document.querySelector("#bottom-divider");
 const otraVez = document.querySelector("#otra-vez");
 const exitButton = document.querySelector("#exit-button");
+const homeButton = document.querySelector("#home-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
@@ -326,6 +327,7 @@ wordNote.style.display = "none";
 bottomDivider.style.display = "none";
 otraVez.style.display = "none";
 exitButton.style.display = "none";
+homeButton.style.display = "none";
   
   const randomIndex = Math.floor(Math.random() * vocabulary.length);
   const randomWord = vocabulary[randomIndex];
