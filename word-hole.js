@@ -300,6 +300,7 @@ const vocabulary = [
 ];
 
 
+const enterHole = document.querySelector("#enter-hole-button");
 const card = document.querySelector("#card");
 const firstWord = document.querySelector("#first-word");
 const lastWord = document.querySelector("#last-word");
@@ -313,7 +314,6 @@ const exitButton = document.querySelector("#exit-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
-const enterHole = document.querySelector("#enter-hole-button");
 
 let revealTimer = null;
 
