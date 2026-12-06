@@ -314,7 +314,7 @@ const homeButton = document.querySelector("#home-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
-const enter-hole = document.querySelector("#enter-hole-button");
+const enterHole = document.querySelector("#enter-hole-button");
 
 let revealTimer = null;
 
@@ -361,7 +361,8 @@ revealTimer = setTimeout(function() {
 
 }, 3000);
 
-enter-hole.addEventListener("click", showRandomCard);
+
+enterHole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
 
 function goodBye() {

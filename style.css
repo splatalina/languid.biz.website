@@ -75,6 +75,7 @@
   color: #FF00FF;
   text-decoration: underline;
   cursor: pointer;
+  margin-top: 35px;
 }
 
 /* Exit: neon green */
@@ -82,14 +83,22 @@
   color: #10FF10;
   text-decoration: underline;
   cursor: pointer;
+  margin-top: 35px;
 }
 
-/* Fade in vocabulary text */
+/* Fade in vocabulary text and buttons */
 #first-word,
-#last-word,
 #part-of-speech,
-#word-note {
+#last-word,
+#word-note,
+#bottom-divider,
+#otra-vez,
+#exit-button {
   animation: fadeIn 1s ease-in;
+}
+#otra-vez,
+#exit-button {
+  animation: fadeIn 3s ease-in;
 }
 
 @keyframes fadeIn {
