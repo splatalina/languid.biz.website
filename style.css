@@ -84,11 +84,13 @@
   cursor: pointer;
 }
 
-/* Fade in vocabulary text */
+/* Fade in vocabulary text and buttons */
 #first-word,
 #last-word,
 #part-of-speech,
-#word-note {
+#word-note,
+#otra-vez,
+#exit-button {
   animation: fadeIn 1s ease-in;
 }
 
