@@ -3,7 +3,7 @@ CSS
   Hide #bye and #card as default
 
 ON LOAD
-  Attach welcome button functionality to #consult addEventListener("click", showRandomCard)
+  Attach welcome button functionality to #enter-hole addEventListener("click", showRandomCard)
   #exit-button.addEventListener("click", sayBye) <- we'll define say by to show #bye and hide others
   attach otra vez to showRandomCard
 
@@ -310,6 +310,7 @@ const topDivider = document.querySelector("#top-divider");
 const bottomDivider = document.querySelector("#bottom-divider");
 const otraVez = document.querySelector("#otra-vez");
 const exitButton = document.querySelector("#exit-button");
+const homeButton = document.querySelector("#home-button");
 
 const welcome = document.querySelector("#welcome");
 const bye = document.querySelector("#bye");
@@ -326,6 +327,7 @@ wordNote.style.display = "none";
 bottomDivider.style.display = "none";
 otraVez.style.display = "none";
 exitButton.style.display = "none";
+homeButton.style.display = "none";
   
   const randomIndex = Math.floor(Math.random() * vocabulary.length);
   const randomWord = vocabulary[randomIndex];
@@ -347,15 +349,18 @@ lastWord.textContent = spanishFirst
   welcome.style.display = "none";
   card.style.display = "block";
 
-  revealTimer = setTimeout(function() {
+revealTimer = setTimeout(function() {
   lastWord.style.display = "block";
   wordNote.style.display = randomWord.note ? "block" : "none";
   bottomDivider.style.display = "block";
-  otraVez.style.display = "block";
-  exitButton.style.display = "block";
+
+  setTimeout(function() {
+    otraVez.style.display = "block";
+    exitButton.style.display = "block";
+  }, 1000);
+
 }, 3000);
-  
-}
+
 
 enterHole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
