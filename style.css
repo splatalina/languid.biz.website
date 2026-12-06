@@ -98,7 +98,7 @@
 }
 #otra-vez,
 #exit-button {
-  animation: fadeIn 1s ease-in;
+  animation: fadeIn 2s ease-in;
 }
 
 @keyframes fadeIn {
