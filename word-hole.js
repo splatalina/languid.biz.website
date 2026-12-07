@@ -319,53 +319,53 @@ let revealTimer = null;
 
 function showRandomCard() {
 
-  clearTimeout(revealTimer);
-  
-  lastWord.style.display = "none";
-wordNote.style.display = "none";
-bottomDivider.style.display = "none";
-otraVez.style.display = "none";
-exitButton.style.display = "none";
-  
-  const randomIndex = Math.floor(Math.random() * vocabulary.length);
-  const randomWord = vocabulary[randomIndex];
+	clearTimeout(revealTimer);
 
-  const spanishFirst = Math.random() < 0.5;
+	lastWord.style.display = "none";
+	wordNote.style.display = "none";
+	bottomDivider.style.display = "none";
+	otraVez.style.display = "none";
+	exitButton.style.display = "none";
 
-firstWord.textContent = spanishFirst
-  ? randomWord.spanish.join(", ")
-  : randomWord.english.join(", ");
+	const randomIndex = Math.floor(Math.random() * vocabulary.length);
+	const randomWord = vocabulary[randomIndex];
 
-partOfSpeech.textContent = randomWord.grammar;
+	const spanishFirst = Math.random() < 0.5;
 
-lastWord.textContent = spanishFirst
-  ? randomWord.english.join(", ")
-  : randomWord.spanish.join(", ");
+	firstWord.textContent = spanishFirst
+		? randomWord.spanish.join(", ")
+		: randomWord.english.join(", ");
 
-  wordNote.textContent = randomWord.note || "";
-  
-  welcome.style.display = "none";
-  card.style.display = "block";
+	partOfSpeech.textContent = randomWord.grammar;
 
-  revealTimer = setTimeout(function() {
-  lastWord.style.display = "block";
-  wordNote.style.display = randomWord.note ? "block" : "none";
-  bottomDivider.style.display = "block";
-  otraVez.style.display = "block";
-  exitButton.style.display = "block";
-}, 3000);
-  
+	lastWord.textContent = spanishFirst
+		? randomWord.english.join(", ")
+		: randomWord.spanish.join(", ");
+
+	wordNote.textContent = randomWord.note || "";
+
+	welcome.style.display = "none";
+	card.style.display = "block";
+
+	revealTimer = setTimeout(function() {
+			lastWord.style.display = "block";
+			wordNote.style.display = randomWord.note ? "block" : "none";
+			bottomDivider.style.display = "block";
+			otraVez.style.display = "block";
+			exitButton.style.display = "block";
+			}, 3000);
+
 }
 
 enterHole.addEventListener("click", showRandomCard);
 otraVez.addEventListener("click", showRandomCard);
 
 function goodBye() {
-  clearTimeout(revealTimer);
+	clearTimeout(revealTimer);
 
-  welcome.style.display = "none";
-  card.style.display = "none";
-  bye.style.display = "block";
+	welcome.style.display = "none";
+	card.style.display = "none";
+	bye.style.display = "block";
 }
 
 exitButton.addEventListener("click", goodBye);
